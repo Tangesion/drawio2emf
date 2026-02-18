@@ -1,0 +1,8 @@
+﻿{
+  "drawio_exe": "D:\\draw.io\\draw.io.exe",
+  "drawio_args": ["--enable-plugins"],
+  "inkscape_exe": "D:\\inkscape\\bin\\inkscape.exe",
+  "python_exe": "python",
+  "watch_dir": "D:\\HUST\\transformer\\drawio_emf\\out",
+  "keep_pdf": false
+}
